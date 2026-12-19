@@ -1,52 +1,28 @@
-# 🍽️ Meal Recipes App
+# Meal Recipes
 
-A Flutter application for discovering meals and exploring recipes using **TheMealDB API**.
+This is a Flutter application developed as part of a laboratory exercise.
 
-## 📱 About the Project
+The application uses TheMealDB API to display different meal categories and recipes. Users can browse categories, search for meals, view recipe details and discover random recipes.
 
-Meal Recipes is a recipe browsing application that allows users to explore different food categories, search for meals, and view detailed recipe information.
+## Features
 
-The application uses data from TheMealDB API to display real recipes, ingredients, preparation instructions, and YouTube video links when available.
+- Display meal categories with images and descriptions.
+- Search for categories.
+- Display meals from a selected category.
+- Search for meals by name.
+- View recipe details, including ingredients and instructions.
+- Open YouTube videos for recipes when available.
+- Get a random recipe.
 
-## ✨ Features
-
-- **Browse Categories** – View different meal categories with images and descriptions.
-- **Search Categories** – Quickly find a category by name.
-- **Browse Meals** – Explore meals belonging to a selected category.
-- **Search Meals** – Search for meals by name.
-- **Random Recipe** – Discover a random recipe with one click.
-- **Recipe Details** – View recipe images, names, categories, areas, ingredients, and preparation instructions.
-- **YouTube Integration** – Open the recipe's YouTube video when available.
-
-## 🛠️ Technologies Used
+## Technologies
 
 - Flutter
 - Dart
 - TheMealDB API
-- HTTP package
-- URL Launcher package
+- HTTP
+- URL Launcher
 
-## 🌐 API
-
-This project uses [TheMealDB API](https://www.themealdb.com/api.php) to retrieve recipe data.
-
-Main endpoints:
-- Categories: `categories.php`
-- Meals by category: `filter.php`
-- Search meals: `search.php`
-- Recipe details: `lookup.php`
-- Random recipe: `random.php`
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-- Flutter SDK
-- Dart SDK
-- Visual Studio Code or Android Studio
-- Chrome or an Android emulator
-
-### Installation
+## How to Run
 
 1. Clone the repository:
 
@@ -54,13 +30,13 @@ Main endpoints:
    git clone https://github.com/sz2206/meal_recipes.git
    ```
 
-2. Navigate to the project directory:
+2. Open the project folder:
 
    ```bash
    cd meal_recipes
    ```
 
-3. Install dependencies:
+3. Get the required packages:
 
    ```bash
    flutter pub get
@@ -72,12 +48,10 @@ Main endpoints:
    flutter run
    ```
 
-To run the application in Chrome:
+## API
 
-```bash
-flutter run -d chrome
-```
+The application uses [TheMealDB](https://www.themealdb.com/api.php) to get categories and recipe information.
 
-## 👩‍💻 Author
+## Author
 
-Developed as part of a Flutter laboratory assignment.
+Student project – Flutter Laboratory Exercise.
